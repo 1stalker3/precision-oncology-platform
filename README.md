@@ -70,17 +70,24 @@ governance/      Data governance, security, and audit policies
 tests/           Automated tests
 docs/            Architecture and technical documentation
 infrastructure/  Local and deployment infrastructure
-Data sources
+```
+
+## Data sources
+
 Potential external knowledge and evidence sources include:
+
 - ClinVar
 - CIViC
 - COSMIC
 - OncoKB (subject to licensing)
 - PubMed
 - ClinicalTrials.gov
+
 Integration will be implemented through explicit adapters with source
 attribution, version tracking, and provenance.
-Security and privacy
+
+## Security and privacy
+
 Clinical and genomic data require strict access controls, secure storage,
 auditability, and appropriate pseudonymization.
 
@@ -89,9 +96,23 @@ processing real patient data.
 
 No real patient data, credentials, secrets, or private datasets should be
 committed to this repository.
-Development status
+
+## Development status
+
 The project is in its initial foundation stage.
 
 Implementation will proceed incrementally, with architecture decisions,
 database design, automated tests, and CI/CD established as part of the
 development process.
+
+## License
+
+This project is licensed under the Apache License, Version 2.0.
+You may obtain a copy of the license in the [LICENSE](LICENSE) file.
+
+The license applies to the project code and does not grant rights to
+third-party datasets, external knowledge bases, clinical records, or other
+externally licensed materials.
+
+Each external data source and integration remains subject to its own
+license, terms of use, attribution requirements, and access restrictions.
